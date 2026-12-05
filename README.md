@@ -13,6 +13,33 @@ and machine learning algorithms.
 I am open to employment, research internships, paid remote
 research opportunities, and international collaborations.
 
+## Technologies and Tools
+
+### Programming and Machine Learning
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge)
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
+
+### Engineering and Circuit Design
+
+![Cadence Virtuoso](https://img.shields.io/badge/Cadence-Virtuoso-B22222?style=for-the-badge)
+![MATLAB](https://img.shields.io/badge/MATLAB-0076A8?style=for-the-badge)
+![Ansys HFSS](https://img.shields.io/badge/Ansys-HFSS-FFB71B?style=for-the-badge)
+![SPICE](https://img.shields.io/badge/SPICE-Circuit_Simulation-555555?style=for-the-badge)
+
+### Research and Development Tools
+
+![LaTeX](https://img.shields.io/badge/LaTeX-008080?style=for-the-badge&logo=latex&logoColor=white)
+![Overleaf](https://img.shields.io/badge/Overleaf-47A141?style=for-the-badge&logo=overleaf&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+
+
+
 ## Education
 
 - **PhD in Electrical and Computer Engineering (Ongoing)**
